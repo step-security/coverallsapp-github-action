@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "composite",
+  "upstream": {
+    "repository": "coverallsapp/github-action",
+    "synced_tag": "v2.3.8",
+    "synced_commit": "8d6379e14d29928660c4ba802d8e85393440b329",
+    "archived": false
+  }
+}
